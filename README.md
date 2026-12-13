@@ -18,3 +18,33 @@ Aplicación web de una sola página desarrollada con Angular y TypeScript para l
 | `/CategoriaForm` · `/CategoriaForm/:id` | `CategoriaForm` | Creación y edición de categorías |
 | `/ListaProducto` · `/ListaProductos` | `ListaProducto` | Listado general de productos |
 | `/ProductoForm` · `/ProductoForm/:id` | `ProductoForm` | Creación y edición de productos |
+
+## Requisitos previos
+
+* [Node.js](https://nodejs.org/) y `npm`
+* Angular CLI (`npm install -g @angular/cli`)
+* Servicio backend de inventario en ejecución (local o remoto)
+
+## Instalación y ejecución local
+
+1. Clona el repositorio
+   ```bash
+   git clone [https://github.com/CindyCastillo215/mini-inventario-frontend.git](https://github.com/CindyCastillo215/mini-inventario-frontend.git)
+   cd mini-inventario-frontend
+   ```
+2. Instala las dependencias
+   ```bash
+   npm install
+   ```
+3. Inicia el servidor de desarrollo usando el proxy configurado
+   ```bash
+   ng serve --proxy-config proxy.conf.json
+   ```
+4. Abre `http://localhost:4200/` en el navegador.
+
+## Tecnologías
+
+* Angular
+* TypeScript
+* HTML5 y CSS3
+* Bootstrap
