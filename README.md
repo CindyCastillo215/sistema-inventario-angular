@@ -10,9 +10,9 @@ Aplicación web de una sola página desarrollada con Angular y TypeScript para l
 * **Consumo de API REST:** capa de servicios dedicada (`categoria-service` y `producto-service`) con soporte de proxy local (`proxy.conf.json`) y configuración para entorno de producción (`environments.prod.ts`).
 * **Interfaz responsiva:** barra de navegación y vistas maquetadas con Bootstrap.
 
-## Rutas Principales
-
-| `/Home` | `Home` | Pantalla principal |
+| Ruta | Vista | Descripción |
+| :--- | :--- | :--- |
+| `/Home` | `Home` | Pantalla principal (redirección por defecto desde `/`) |
 | `/ListaCategoria` · `/ListaCategorias` | `ListaCategoria` | Listado general de categorías |
 | `/CategoriaForm` · `/CategoriaForm/:id` | `CategoriaForm` | Creación y edición de categorías |
 | `/ListaProducto` · `/ListaProductos` | `ListaProducto` | Listado general de productos |
